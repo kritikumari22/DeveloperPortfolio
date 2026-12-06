@@ -1,0 +1,62 @@
+===== ls -la ~ =====
+total 88
+drwxr-x--- 13 kriti kriti  4096 Dec  6 05:17 .
+drwxr-xr-x  3 root  root   4096 Oct 21 15:53 ..
+-rw-------  1 kriti kriti 11462 Dec  5 18:02 .bash_history
+-rw-r--r--  1 kriti kriti   220 Oct 21 15:53 .bash_logout
+-rw-r--r--  1 kriti kriti  3771 Oct 21 15:53 .bashrc
+drwxr-x---  4 kriti kriti  4096 Oct 21 15:55 .cache
+drwxr-x---  3 kriti kriti  4096 Oct 21 15:55 .config
+-rw-r--r--  1 kriti kriti    50 Nov 21 06:08 .gitconfig
+-rw-------  1 kriti kriti    20 Dec  2 13:00 .lesshst
+drwx------  3 kriti kriti  4096 Oct 30 04:40 .local
+-rw-rw-r--  1 kriti kriti     0 Dec  6 05:17 .motd_shown
+-rw-r--r--  1 kriti kriti   807 Oct 21 15:53 .profile
+drwxr-xr-x  8 kriti kriti  4096 Dec  5 17:41 DeveloperPortfolio
+drwxr-xr-x  7 kriti kriti  4096 Dec  2 12:48 Downloads
+drwxr-xr-x  2 kriti kriti  4096 Dec  6 05:22 Linux
+drwxr-xr-x  3 kriti kriti  4096 Dec  1 16:51 LinuxPractice
+-rw-r--r--  1 kriti kriti     0 Oct 29 17:57 bash
+drwxr-xr-x  2 kriti kriti  4096 Dec  2 12:47 cse103_backups
+drwxr-xr-x  4 kriti kriti  4096 Nov 21 06:11 cse103_lab
+drwxr-xr-x  6 kriti kriti  4096 Oct 22 17:05 linux_practice
+-rwxr-xr-x  1 kriti kriti   789 Nov  7 04:52 script4_backup.sh
+drwxr-xr-x  2 kriti kriti  4096 Oct 28 05:08 text
+===== ps aux =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24292 15364 ?        Ss   05:17   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  05:17   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   05:17   0:00 init-watcher
+root           9  0.0  0.0   3820  2296 hvc0     Sl+  05:17   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          49  0.0  0.2  50668 19532 ?        S<s  05:17   0:00 /usr/lib/systemd/systemd-journald
+systemd+      85  0.0  0.1  22448 14500 ?        Ss   05:17   0:00 /usr/lib/systemd/systemd-resolved
+root          97  0.0  0.1  35256 12292 ?        Ss   05:17   0:00 /usr/lib/systemd/systemd-udevd
+root         156  0.0  0.0   2888  2012 ?        Ss   05:17   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         164  0.0  0.0   4472  3164 ?        Ss   05:17   0:00 /usr/sbin/cron -f -P
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         156G   92G   64G  59% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  564K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             156G   92G   64G  59% /mnt/c
+D:\             126G   98M  126G   1% /mnt/d
+E:\             196G  100M  196G   1% /mnt/e
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           766M   12K  766M   1% /run/user/1000
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       572Mi       6.8Gi       4.1Mi       305Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
