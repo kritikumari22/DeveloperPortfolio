@@ -1,0 +1,7 @@
+whoami
+pwd
+uname -a
+date
+ls
+df -h
+free -h
