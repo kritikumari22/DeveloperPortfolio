@@ -1,0 +1,24 @@
+================================
+       SYSTEM INFORMATION
+================================
+Name: Kriti Kumari
+Roll Number: 2601010305
+Date: Sun Dec  6 06:08:42 UTC 2026
+
+CPU Information:
+Model name:                              Intel(R) Core(TM) Ultra 5 125H
+
+Memory Information:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       574Mi       6.8Gi       4.1Mi       305Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 3 CPU Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          97  0.0  0.1  35256 12292 ?        Ss   05:17   0:01 /usr/lib/systemd/systemd-udevd
+root           1  0.0  0.1  24292 15364 ?        Ss   05:17   0:00 /sbin/init
+root         339  0.0  0.0   3892  1560 ?        S    05:17   0:00 /init
+
+================================
+        END OF REPORT
+================================
